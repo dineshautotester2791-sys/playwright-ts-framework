@@ -1,11 +1,5 @@
 pipeline {
-    agent {
-        docker {
-            // Match this tag to your @playwright/test version in package.json
-            image 'mcr.microsoft.com/playwright:v1.49.0-noble'
-            args '--ipc=host'
-        }
-    }
+    agent any
 
     environment {
         CI = 'true'
