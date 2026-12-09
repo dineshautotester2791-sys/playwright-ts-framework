@@ -1,0 +1,5 @@
+2026-12-02 10:30:23 [INFO] - Clicked on: Sign In Navigation Link
+2026-12-02 10:30:24 [INFO] - Entered text 'wronguser@practicesoftwaretesting.com' into: Email Field
+2026-12-02 10:30:24 [INFO] - Entered text 'wrongpass' into: Password Field
+2026-12-02 10:30:24 [INFO] - Clicked on: Login Submit Button
+2026-12-02 10:30:25 [INFO] - Fetched text 'Invalid email or password' from: Login Error Message
